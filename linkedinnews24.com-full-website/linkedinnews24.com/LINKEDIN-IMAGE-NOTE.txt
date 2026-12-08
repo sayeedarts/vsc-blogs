@@ -1,0 +1,1 @@
+All editorial image files are bundled under assets/images and referenced locally by the HTML pages. Upload this entire site folder, including the assets directory, to the website document root.

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>telecom | linkedinnews.blog</title>
+<meta name="description" content="Money, leaders and the work of growth">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://linkedinnews.blog/topic-telecom.html">
+<meta property="og:url" content="https://linkedinnews.blog/topic-telecom.html">
+<meta property="og:title" content="linkedinnews.blog — Money, leaders and the work of growth">
+<meta property="og:description" content="A weekly magazine on money, leadership and companies, India first.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f4c4a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+/* VOICE: a considered weekly — unhurried, analytical, written for leaders who read to the end.
+   IDEA: the printed issue: cover, contents page, a feature opening, the back-of-book numbers.
+   PICTURE: a cut-paper collage cover (coins, ledger lines, an upward step) in teal and marigold, re-cut per story.
+   COLOUR and TYPE: deep teal fields, white paper, marigold accent; Newsreader display serif with Instrument Sans.
+   LAYOUT: centred masthead → full-bleed teal cover → contents → feature opening → numbers band → briefly. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a19);--ink:light-dark(#141818,#eef3f1);--sub:light-dark(#566160,#a7b6b3);--rule:light-dark(#d9dfdd,#25403d);--teal:#0f4c4a;--tealx:light-dark(#0f4c4a,#7fc9c2);--gold:#f4a300;--paper:light-dark(#f4f7f6,#12302e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+.serif{font-family:Newsreader,Georgia,serif;font-optical-sizing:auto;text-wrap:balance}
+.mast{text-align:center;padding:22px 0 0}
+.mast .row1{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--sub);gap:10px}
+.mast .row1 button{min-height:44px;padding:0 16px;border:1px solid var(--rule);background:none;color:var(--ink);font:600 14px 'Instrument Sans',sans-serif;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.mast .row1 button:hover{border-color:var(--tealx)}
+.word{display:inline-flex;align-items:center;gap:14px;margin:6px 0 4px}
+.word b{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(36px,7vw,84px);line-height:.95;letter-spacing:-.03em;font-style:italic}
+.issue{font-size:14px;color:var(--sub);margin:0 0 14px}
+nav.secs{display:flex;justify-content:center;gap:4px 22px;flex-wrap:wrap;border-block:1px solid var(--ink);padding:4px 0}
+nav.secs a{flex:none;padding:10px 2px;font-weight:600;font-size:15px}
+nav.secs a.on,nav.secs a:hover{box-shadow:inset 0 -3px var(--gold)}
+.cover{background:var(--teal);color:#fff;margin-top:26px}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(28px,5vw,60px);align-items:center}
+.collage{width:100%;height:auto;display:block}
+.cover .k{color:var(--gold);font-weight:700;font-size:15px}
+.cover h1{font-size:clamp(36px,5.2vw,64px);line-height:1.02;font-weight:600;margin:10px 0 16px}
+.cover h1 a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:8px;text-decoration-thickness:3px}
+.cover p.s{font-family:Newsreader,serif;font-style:italic;font-size:22px;line-height:1.4;opacity:.92;margin:0 0 22px}
+.also{border-top:1px solid rgba(255,255,255,.3);padding-top:14px;display:grid;gap:10px}
+.also a{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;font-weight:600;line-height:1.3}
+.also a span{color:var(--gold);font-size:13px;font-weight:700}
+.also a:hover b{text-decoration:underline}
+.band{padding-block:clamp(30px,5vw,64px)}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:8px}
+.sh h2{font-size:clamp(28px,3.2vw,40px);font-weight:600;margin:0;font-style:italic}
+.sh span{color:var(--sub);font-size:14px}
+.toc{columns:2;column-gap:48px}
+.toc a{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule);break-inside:avoid;align-items:baseline}
+.toc .c{font-size:13px;font-weight:700;color:var(--tealx)}
+.toc b{font-family:Newsreader,serif;font-size:21px;font-weight:500;line-height:1.25}
+.toc i{font-style:normal;font-size:13px;color:var(--sub);white-space:nowrap}
+.toc a:hover b{color:var(--tealx)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.feat .pic{background:var(--paper);aspect-ratio:4/5;overflow:hidden}
+.feat .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{display:block;width:100%;height:auto;object-fit:cover}
+.coverpic img{aspect-ratio:4/3.4}
+.capm{font-size:12px;opacity:.75;margin:8px 0 0}
+.brief .ph{aspect-ratio:3/2;margin-bottom:12px}
+.banner{background:none;max-width:1200px;margin:0 auto 34px;padding:0 max(5vw,16px)}.banner img{aspect-ratio:21/9}
+.feat h2{font-size:clamp(32px,4vw,50px);font-weight:600;line-height:1.05;margin:8px 0 14px}
+.feat .s{font-family:Newsreader,serif;font-style:italic;font-size:21px;color:var(--sub);margin:0 0 20px}
+.dc:first-letter{font-family:Newsreader,serif;float:left;font-size:84px;line-height:.78;font-weight:600;margin:8px 12px 0 0;color:var(--tealx)}
+.feat p{margin:0 0 1em}
+.more{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--tealx);border-bottom:2px solid var(--gold)}
+.nums{background:var(--paper)}
+.nums .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.nums a{padding:22px 22px 22px 0;border-right:1px solid var(--rule);display:block}
+.nums a+a{padding-left:22px}.nums a:last-child{border-right:0}
+.nums .v{font-family:Newsreader,serif;font-weight:600;font-size:clamp(34px,4vw,52px);line-height:1;color:var(--tealx)}
+.nums .v small{display:block;font-family:'Instrument Sans',sans-serif;font-size:13px;color:var(--sub);font-weight:700;margin-top:8px}
+.nums .l{margin-top:10px;font-size:15px;line-height:1.4}
+.brief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.brief article{border-bottom:4px solid var(--teal);padding-bottom:14px}
+.brief h3{font-family:Newsreader,serif;font-size:24px;font-weight:600;line-height:1.15;margin:6px 0 8px}
+.brief h3 a:hover{color:var(--tealx)}
+.brief p{margin:0;color:var(--sub);font-size:16px}
+.meta{font-size:13px;color:var(--sub)}.meta b{color:var(--tealx)}
+/* story */
+.sopen{text-align:center;max-width:860px;margin:0 auto;padding-top:clamp(30px,5vw,60px);padding-bottom:24px}
+.sopen h1{font-size:clamp(36px,5.4vw,66px);line-height:1.03;font-weight:600;margin:14px 0 18px}
+.sopen .s{font-family:Newsreader,serif;font-style:italic;font-size:clamp(20px,2.2vw,25px);color:var(--sub);line-height:1.4;margin:0 auto;max-width:44ch}
+.by{margin-top:22px;font-size:14px;color:var(--sub);display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+
+
+.read{max-width:680px;margin:0 auto}
+.read p{font-family:Newsreader,Georgia,serif;font-size:21px;line-height:1.62;margin:0 0 1.05em}
+.read .dc:first-letter{font-size:96px}
+.pull{margin:34px 0;padding:22px 0;border-block:2px solid var(--gold);font-family:Newsreader,serif;font-style:italic;font-size:clamp(24px,3vw,30px);line-height:1.3;text-align:center;color:var(--tealx)}
+.fig{margin:30px 0;background:var(--paper);padding:18px 20px 10px}
+.fig .t{font-weight:700;font-size:14px}
+.fig figcaption{font-size:13px;color:var(--sub);padding:4px 0}
+.chart{width:100%;height:auto;display:block}
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s .3s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.notes{border-top:1px solid var(--ink);margin-top:34px;padding-top:16px;font-size:15px}
+.notes h2{font-family:Newsreader,serif;font-style:italic;font-weight:600;font-size:24px;margin:0 0 8px}
+.notes ol{padding-left:20px;margin:0}.notes li{margin:6px 0}.notes a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.notes p{color:var(--sub);font-size:14px}
+.tools{display:flex;gap:10px;justify-content:center;margin-top:18px}
+.tools button,.tools a{min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--ink);font:600 14px 'Instrument Sans',sans-serif;cursor:pointer;display:inline-flex;align-items:center}
+/* search */
+#srch{position:fixed;inset:0;z-index:50;background:rgba(9,40,38,.7);padding:8vh 16px}
+#srch .box{max-width:720px;margin:0 auto;background:var(--bg);padding:8px 26px 20px}
+#sform{display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--ink)}
+#sq{flex:1;border:0;background:none;color:var(--ink);font:italic 500 26px Newsreader,serif;height:68px}
+#sq:focus-visible{outline:none}
+#sform button{min-height:44px;padding:0 14px;border:1px solid var(--rule);background:none;color:var(--ink);font:600 14px 'Instrument Sans',sans-serif;border-radius:999px;cursor:pointer}
+#sr{max-height:60vh;overflow:auto}
+.hint{color:var(--sub);font-size:14px}
+.chip{border:1px solid var(--rule);border-radius:999px;background:none;color:var(--ink);padding:8px 14px;margin:4px 2px;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer;min-height:40px}
+.chip:hover{border-color:var(--gold)}
+.hit{display:block;padding:14px 0;border-bottom:1px solid var(--rule)}
+.hit b{display:block;font-family:Newsreader,serif;font-size:22px;font-weight:500;line-height:1.2}.hit span{display:block;color:var(--sub);font-size:14px}.hit .hk{color:var(--tealx);font-weight:700;font-size:12px}
+.hit:hover b{color:var(--tealx)}
+footer{background:var(--teal);color:#e6efed;padding:44px 0 30px;margin-top:30px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{font-family:Newsreader,serif;font-style:italic;font-size:26px;font-weight:600;margin:0 0 10px;color:#fff}
+footer a{display:block;padding:5px 0;color:#d4e3e0}footer a:hover{color:var(--gold)}
+footer p{margin:0 0 10px;color:#c4d6d2;font-size:15px}
+footer .fine{border-top:1px solid rgba(255,255,255,.2);margin-top:26px;padding-top:14px;font-size:13px;color:#a9c3be}
+@media(max-width:900px){.cover .wrap,.feat{grid-template-columns:minmax(0,1fr)}.toc{columns:1}.nums .g{grid-template-columns:repeat(2,minmax(0,1fr))}.nums a:nth-child(n){padding:18px 16px 18px 0;border-right:0;border-bottom:1px solid var(--rule)}.brief{grid-template-columns:minmax(0,1fr)}.feat .pic{aspect-ratio:16/9}}
+@media(max-width:600px){.mast .row1 .d{display:none}.toc a{grid-template-columns:minmax(0,1fr)}.toc i{display:none}nav.secs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:18px}.read p{font-size:19px}footer .cols{grid-template-columns:1fr}.also a{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.ln{animation:none;stroke-dashoffset:0}}
+.pg h1,.pg h2{font-family:Newsreader,Georgia,serif;font-weight:600}.pg h1{font-style:italic}
+</style>
+<style>
+.pg{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,60px) max(4vw,16px) 40px}
+.pg h1{font-size:clamp(32px,4.5vw,50px);line-height:1.05;margin:10px 0 18px}
+.pg h2{font-size:22px;margin:28px 0 8px}
+.pg p,.pg li{font-size:17px;line-height:1.7}
+.pg a{text-decoration:underline;text-underline-offset:3px}
+.pg .lede{font-size:20px;opacity:.85}
+.pg .small{font-size:14px;opacity:.7}
+.pgcrumb{font-size:14px;opacity:.75}.pgcrumb a{text-decoration:none}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+.sform{display:grid;gap:14px;margin:20px 0;max-width:560px}
+.sform label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.sform input,.sform textarea{font:inherit;font-size:16px;font-weight:400;padding:12px 14px;border:1.5px solid currentColor;border-radius:4px;background:transparent;color:inherit;min-height:48px}
+.sform button{justify-self:start;min-height:48px;padding:0 24px;font:inherit;font-weight:700;border:0;border-radius:4px;background:currentColor;cursor:pointer}
+.sform button{background:var(--ink,#111);color:var(--bg,#fff)}
+.fmsg{font-size:15px;margin:0}
+.tlist{display:grid;gap:0}.tlist a{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid rgba(128,128,128,.3);text-decoration:none;align-items:start}
+.tlist b{display:block;font-size:19px;line-height:1.25;margin:2px 0 4px}.tlist small{opacity:.7}.tlist span{font-size:15px}
+.tph{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.topics a{font-size:14px;padding:8px 12px;border:1px solid rgba(128,128,128,.45);border-radius:999px;text-decoration:none}
+.topics a:hover{border-color:currentColor}
+footer .legal{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:24px;padding-top:16px;border-top:1px solid rgba(128,128,128,.35)}
+footer .legal a{display:inline-flex;align-items:center;min-height:36px;padding:0;font-size:14px}
+@media(max-width:600px){.cgrid{grid-template-columns:1fr}.tlist a{grid-template-columns:100px minmax(0,1fr)}}
+</style><script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"linkedinnews.blog","url":"https://linkedinnews.blog/"}</script><style>.linkedin-logo{display:block;flex:none;width:172px;height:auto}.brand-suffix{font:600 22px/1 Inter,Arial,Helvetica,sans-serif;letter-spacing:-.02em;white-space:nowrap;color:inherit}</style>
+</head>
+<body>
+<header class="wrap mast">
+  <div class="row1"><span class="d">Weekly · India edition</span><span>Issue of 25 November 2026</span><button type="button" data-open-search="" aria-label="Search linkedinnews.blog"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2.4"></circle><path d="m15.5 15.5 6 6" stroke="currentColor" stroke-width="2.4"></path></svg>Search</button></div>
+  <a href="index.html" class="word" aria-label="linkedinnews.blog home"><img class="linkedin-logo" src="assets/linkedin-logo.svg" alt="LinkedIn" width="172" height="53"><span class="brand-suffix">news.blog</span></a>
+  <p class="issue">Money, leaders and the work of growth</p>
+  <nav class="secs" aria-label="Sections">
+    <a data-nav="" href="index.html">This issue</a>
+    <a data-nav="" href="section-banking.html">Banking</a>
+    <a data-nav="" href="section-capital.html">Capital</a>
+    <a data-nav="" href="section-economy.html">Economy</a>
+    <a data-nav="" href="section-leadership.html">Leadership</a>
+    <a data-nav="" href="section-world.html">World</a>
+  </nav>
+</header>
+<main id="view"><article class="pg"><nav class="pgcrumb"><a href="index.html">Home</a> / Topic</nav><h1>telecom</h1><p class="lede">1 story</p><div class="tlist"><a href="story-jio-listing.html"><img class="tph" src="assets/images/photo-1610548822783-33fb5cb0e3a8.jpg" alt="A smartphone home screen held in hand" width="1400" height="875"><span><small>Capital · 28 Oct 2026</small><b>Jio Platforms lists 21% above issue price after a ₹30,213-crore IPO</b>India's most anticipated listing drew bids for 15 times the shares on offer and debuted at ₹1,358.</span></a></div></article></main>
+<div id="srch" hidden="" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="box">
+    <form id="sform" role="search"><label for="sq" style="position:absolute;left:-9999px">Search linkedinnews.blog</label><input id="sq" type="search" placeholder="Search the issue…" autocomplete="off"><button type="button" data-close-search="">Close</button></form>
+    <div id="sr"></div>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>linkedinnews.blog</h3><p>A weekly magazine on money, leadership and the companies shaping India and the world. Our pieces draw together reporting from the publications and official documents credited at the end of each one.</p></div>
+      <div><h3>Sections</h3><a href="section-banking.html">Banking</a><a href="section-capital.html">Capital</a><a href="section-economy.html">Economy</a><a href="section-leadership.html">Leadership</a><a href="section-world.html">World</a></div>
+      <div><h3>Our standards</h3><p>Figures carry their dates. Sources are named and linked. Corrections are made in the piece and noted.</p><a href="index.html" data-open-search="">Search past pieces</a></div>
+    </div>
+    <nav class="legal" aria-label="Site information"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="newsletter.html">Newsletter</a><a href="advertise.html">Advertise</a><a href="archive.html">All stories</a><a href="editorial-policy.html">Editorial policy</a><a href="fact-checking-policy.html">Fact-checking</a><a href="corrections-policy.html">Corrections</a><a href="grievance-redressal.html">Grievance redressal</a><a href="privacy-policy.html">Privacy</a><a href="cookie-policy.html">Cookies</a><a href="terms-and-conditions.html">Terms</a></nav><div class="fine">© 2026 linkedinnews.blog. Issue of 25 November 2026. Nothing here is investment advice. An independent publication. Not affiliated with, sponsored or endorsed by LinkedIn Corporation.</div>
+  </div>
+</footer>
+
+
+
+<script src="site.js" defer></script>
+</body></html>

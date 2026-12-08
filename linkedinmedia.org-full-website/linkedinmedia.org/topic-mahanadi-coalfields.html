@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahanadi Coalfields | linkedinmedia.org</title>
+<meta name="description" content="The economy, in numbers">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://linkedinmedia.org/topic-mahanadi-coalfields.html">
+<meta property="og:url" content="https://linkedinmedia.org/topic-mahanadi-coalfields.html">
+<meta property="og:title" content="linkedinmedia.org — The economy, in numbers">
+<meta property="og:description" content="Charts first: India's economy, markets and banks, sourced and dated.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#b8f5d0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+/* VOICE: a graphics-desk bulletin — finding first, the number large, the chart honest, the source underneath.
+   IDEA: a statistical chart book: every story opens with its own figure.
+   PICTURE: the week's key number on a mint field beside its chart, then a book of sourced charts.
+   COLOUR and TYPE: black and white plus one mint field (night: black ground, mint ink); Space Grotesk 700 with Inter.
+   LAYOUT: split hero (number | chart) → indicator table with sparklines → chart book grid → world list. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0a0a);--ink:light-dark(#0a0a0a,#f2f2f2);--sub:light-dark(#555,#a6a6a6);--rule:light-dark(#e2e2e2,#262626);--mint:#b8f5d0;--mf:light-dark(#b8f5d0,#0f2a1c);--mink:light-dark(#0a0a0a,#b8f5d0);--line:light-dark(#0a0a0a,#b8f5d0);--soft:light-dark(#f4f4f4,#151515)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 6px var(--mint)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.g{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ink)}
+.hb{display:flex;align-items:center;gap:22px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:24px;flex:none}
+nav.n{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.n a{flex:none;padding:8px 12px;font-weight:600;font-size:15px}
+nav.n a.on{background:var(--mint);color:#0a0a0a}
+nav.n a:hover{text-decoration:underline;text-underline-offset:4px}
+.sb{flex:none;height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+.sb:hover{background:var(--mint);color:#0a0a0a}
+.sb kbd{font:600 12px Inter;border:1px solid currentColor;padding:0 5px;opacity:.6}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--ink)}
+.split .num{background:var(--mf);color:var(--mink);padding:clamp(28px,5vw,64px) max(4vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+.split .k{font-weight:600;font-size:14px}
+.big{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:clamp(84px,14vw,200px);line-height:.85;letter-spacing:-.05em}
+.split h1{font-size:clamp(26px,3vw,38px);margin:0}
+.split .dek{margin:12px 0 0;font-size:17px;max-width:46ch}
+.split .go{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;background:var(--mink);color:var(--mf);font-weight:700;align-self:flex-start}
+.split .ch{padding:clamp(24px,4vw,52px) max(4vw,16px);display:flex;flex-direction:column;justify-content:center}
+.ft{font-weight:700;font-size:15px;margin-bottom:6px}
+.src{font-size:13px;color:var(--sub);margin-top:6px}
+.chart{width:100%;height:auto;display:block}
+.chart .bar{transform-box:fill-box;transform-origin:bottom;animation:grow .8s cubic-bezier(.3,.8,.2,1) both;animation-delay:var(--d)}
+@keyframes grow{from{transform:scaleY(0)}}
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.3s .2s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.band{padding-block:clamp(30px,4.5vw,60px)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}
+.sh h2{font-size:clamp(26px,3vw,36px);margin:0}
+.sh span{font-size:14px;color:var(--sub)}
+table.ind{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ind th{font-size:13px;font-weight:600;color:var(--sub);text-align:left;padding:10px 10px 10px 0;border-bottom:1.5px solid var(--ink)}
+.ind td{padding:14px 10px 14px 0;border-bottom:1px solid var(--rule);vertical-align:middle}
+.ind .n{text-align:right;white-space:nowrap}.md{display:none;color:var(--sub);font-size:13px}
+.ind .v{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:22px}
+.ind a{font-weight:600}.ind a:hover{text-decoration:underline}
+.ind tr:hover td{background:var(--soft)}
+.pos{box-shadow:inset 0 -.5em var(--mint);color:#0a0a0a;padding:0 2px}
+:root[data-theme=dark] .pos{color:var(--ink);box-shadow:inset 0 -.5em #1f5a3a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pos{color:var(--ink);box-shadow:inset 0 -.5em #1f5a3a}}
+.spark{width:110px;height:30px}
+.ph{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.split .pic{position:relative;margin:0}.split .pic img{height:100%;aspect-ratio:auto;min-height:420px}
+.split .pic figcaption{position:absolute;left:0;bottom:0;background:var(--bg);color:var(--sub);font-size:12px;padding:6px 10px}
+.book .ph{margin:12px 0 0}
+.bk{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;padding:10px 0 0}.bk b{font-family:'Space Grotesk',Inter,sans-serif;font-size:22px}
+.shd .r .ph{margin-bottom:14px}
+.cap{font-size:12px;color:var(--sub);margin:6px 0 0}
+.book{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1.5px solid var(--ink)}
+.book article{padding:24px 26px 26px 0;border-bottom:1px solid var(--rule)}
+.book article:nth-child(2n){padding:24px 0 26px 26px;border-left:1px solid var(--rule)}
+.book h3{font-size:clamp(21px,2.2vw,26px);margin:6px 0 4px}
+.book h3 a:hover{text-decoration:underline;text-decoration-color:var(--mint);text-decoration-thickness:4px;text-underline-offset:4px}
+.book p{margin:0 0 12px;color:var(--sub);font-size:15px}
+.tag{font-size:13px;font-weight:700;display:flex;gap:10px}.tag span{font-weight:500;color:var(--sub)}
+.fig{background:var(--soft);padding:12px 14px 6px}
+.wl article{display:grid;grid-template-columns:170px minmax(0,1fr) 180px;gap:20px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:center}
+.wl h3{font-size:21px;margin:0 0 4px}.wl p{margin:0;color:var(--sub);font-size:15px}
+.wl h3 a:hover{text-decoration:underline}
+/* story */
+.shd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border-bottom:1px solid var(--ink)}
+.shd .l{padding:clamp(26px,4vw,52px) max(4vw,16px)}
+.shd .r{background:var(--mf);color:var(--mink);padding:clamp(22px,3.5vw,44px) max(4vw,16px);display:flex;flex-direction:column;justify-content:center}
+.shd h1{font-size:clamp(30px,4vw,50px);margin:12px 0 14px}
+.shd .dek{font-size:19px;color:var(--sub);margin:0}
+.shd .m{margin-top:20px;font-size:14px;color:var(--sub);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.shd .m button{min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.shd .r .bigs{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:clamp(56px,8vw,110px);line-height:.9;letter-spacing:-.04em}
+.cols2{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:56px;padding-block:36px}
+.txt p{font-size:18px;line-height:1.7;margin:0 0 1.1em}
+.txt>p:first-child{font-size:21px;line-height:1.55;font-weight:500}
+.notes{border-top:1.5px solid var(--ink);padding-top:14px;margin-top:24px}
+.notes h2{font-size:22px;margin:0 0 8px}
+.notes ol{padding-left:20px;margin:0}.notes li{margin:6px 0}.notes a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--sub)}
+.notes p{font-size:14px;color:var(--sub)}
+.rail{display:grid;gap:14px;align-self:start;position:sticky;top:84px}
+.rail a{display:block;padding:14px 0;border-top:1px solid var(--rule)}
+.rail a b{display:block;font-family:'Space Grotesk',Inter,sans-serif;font-size:18px;line-height:1.2}
+.rail a:hover b{text-decoration:underline}
+/* search */
+#srch{position:fixed;inset:0;z-index:50;background:color-mix(in srgb,var(--mf) 85%,transparent);padding:8vh 16px}
+#srch .box{max-width:720px;margin:0 auto;background:var(--bg);border:1.5px solid var(--ink)}
+#sform{display:flex;border-bottom:1.5px solid var(--ink)}
+#sq{flex:1;border:0;background:none;color:var(--ink);font:700 22px 'Space Grotesk',Inter,sans-serif;padding:0 18px;height:64px}
+#sq:focus-visible{outline:none;box-shadow:none}
+#sform button{width:84px;border:0;border-left:1.5px solid var(--ink);background:var(--mint);color:#0a0a0a;font:700 14px Inter,sans-serif;cursor:pointer}
+#sr{max-height:60vh;overflow:auto;padding:6px 18px 16px}
+.hint{color:var(--sub);font-size:14px}
+.chip{border:1.5px solid var(--ink);background:none;color:var(--ink);padding:8px 12px;margin:4px 2px;font:600 14px Inter,sans-serif;cursor:pointer;min-height:40px}
+.chip:hover{background:var(--mint);color:#0a0a0a}
+.hit{display:block;padding:12px 0;border-top:1px solid var(--rule)}
+.hit b{display:block;font-family:'Space Grotesk',Inter,sans-serif;font-size:19px;line-height:1.2}.hit span{display:block;color:var(--sub);font-size:14px}.hit .hk{font-weight:700;color:var(--ink);font-size:12px}
+.hit:hover b{text-decoration:underline}
+footer{border-top:1.5px solid var(--ink);padding:40px 0 28px;margin-top:20px}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+footer h3{font-family:'Space Grotesk',Inter,sans-serif;font-size:20px;margin:0 0 10px}
+footer a{display:block;padding:5px 0;color:var(--sub)}footer a:hover{color:var(--ink)}
+footer p{color:var(--sub);margin:0 0 10px;font-size:15px}
+footer .fine{margin-top:24px;font-size:13px;color:var(--sub)}
+@media(max-width:900px){.split,.shd{grid-template-columns:minmax(0,1fr)}.cols2{grid-template-columns:minmax(0,1fr)}.rail{position:static}.book{grid-template-columns:minmax(0,1fr)}.book article:nth-child(n){padding:22px 0;border-left:0}}
+@media(max-width:600px){.logo{font-size:19px}.sb{padding:0 10px;font-size:0;gap:0}.hb{flex-wrap:wrap;gap:8px;padding-top:8px}nav.n{order:3;flex-basis:100%}.sb{margin-left:auto}.sb kbd{display:none}.ind .hide{display:none}.ind .v{font-size:18px}.md{display:block}.md:before{content:''}.wl article{grid-template-columns:minmax(0,1fr)}.wl .ph{display:none}footer .cols{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ln,.chart .bar{animation:none}.ln{stroke-dashoffset:0}}
+.pg h1,.pg h2{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;letter-spacing:-.02em}
+</style>
+<style>
+.pg{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,60px) max(4vw,16px) 40px}
+.pg h1{font-size:clamp(32px,4.5vw,50px);line-height:1.05;margin:10px 0 18px}
+.pg h2{font-size:22px;margin:28px 0 8px}
+.pg p,.pg li{font-size:17px;line-height:1.7}
+.pg a{text-decoration:underline;text-underline-offset:3px}
+.pg .lede{font-size:20px;opacity:.85}
+.pg .small{font-size:14px;opacity:.7}
+.pgcrumb{font-size:14px;opacity:.75}.pgcrumb a{text-decoration:none}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+.sform{display:grid;gap:14px;margin:20px 0;max-width:560px}
+.sform label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.sform input,.sform textarea{font:inherit;font-size:16px;font-weight:400;padding:12px 14px;border:1.5px solid currentColor;border-radius:4px;background:transparent;color:inherit;min-height:48px}
+.sform button{justify-self:start;min-height:48px;padding:0 24px;font:inherit;font-weight:700;border:0;border-radius:4px;background:currentColor;cursor:pointer}
+.sform button{background:var(--ink,#111);color:var(--bg,#fff)}
+.fmsg{font-size:15px;margin:0}
+.tlist{display:grid;gap:0}.tlist a{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid rgba(128,128,128,.3);text-decoration:none;align-items:start}
+.tlist b{display:block;font-size:19px;line-height:1.25;margin:2px 0 4px}.tlist small{opacity:.7}.tlist span{font-size:15px}
+.tph{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.topics a{font-size:14px;padding:8px 12px;border:1px solid rgba(128,128,128,.45);border-radius:999px;text-decoration:none}
+.topics a:hover{border-color:currentColor}
+footer .legal{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:24px;padding-top:16px;border-top:1px solid rgba(128,128,128,.35)}
+footer .legal a{display:inline-flex;align-items:center;min-height:36px;padding:0;font-size:14px}
+@media(max-width:600px){.cgrid{grid-template-columns:1fr}.tlist a{grid-template-columns:100px minmax(0,1fr)}}
+</style><script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"linkedinmedia.org","url":"https://linkedinmedia.org/"}</script><style>@media(prefers-color-scheme:dark){.chart [fill="#0a0a0a"]{fill:#b8f5d0}.chart [stroke="#0a0a0a"]{stroke:#b8f5d0}}</style>
+<style>.linkedin-logo{display:block;flex:none;width:172px;height:auto}.brand-suffix{font:600 22px/1 Inter,Arial,Helvetica,sans-serif;letter-spacing:-.02em;white-space:nowrap;color:inherit}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap hb">
+    <a href="index.html" class="logo" aria-label="linkedinmedia.org home"><img class="linkedin-logo" src="assets/linkedin-logo.svg" alt="LinkedIn" width="172" height="53"><span class="brand-suffix">media</span></a>
+    <nav class="n" aria-label="Sections">
+      <a data-nav="" href="index.html">Front</a>
+      <a data-nav="" href="section-economy.html">Economy</a>
+      <a data-nav="" href="section-markets.html">Markets</a>
+      <a data-nav="" href="section-banking.html">Banking</a>
+      <a data-nav="" href="section-capital.html">Capital</a>
+      <a data-nav="" href="section-tech.html">Tech</a>
+      <a data-nav="" href="section-world.html">World</a>
+    </nav>
+    <button class="sb" data-open-search="" aria-label="Search linkedinmedia.org"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2.6"></circle><path d="m15.5 15.5 6 6" stroke="currentColor" stroke-width="2.6"></path></svg>Search <kbd>/</kbd></button>
+  </div>
+</header>
+<main id="view"><article class="pg"><nav class="pgcrumb"><a href="index.html">Home</a> / Topic</nav><h1>Mahanadi Coalfields</h1><p class="lede">1 story</p><div class="tlist"><a href="story-mcl-ipo.html"><img class="tph" src="assets/images/photo-1654461339694-128902c5c075.jpg" alt="A giant excavator in an open-cast coal mine" width="1400" height="875"><span><small>Capital · 20 Nov 2026</small><b>Mahanadi Coalfields' ₹8,981-crore IPO: institutions bid early, retail waits</b>Coal India is selling a 10% stake in its largest producing subsidiary. The issue closed on 23 November and is due to list on 27 November.</span></a></div></article></main>
+<div id="srch" hidden="" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="box">
+    <form id="sform" role="search"><label for="sq" style="position:absolute;left:-9999px">Search linkedinmedia.org</label><input id="sq" type="search" placeholder="Search an indicator, company or country" autocomplete="off"><button type="button" data-close-search="">Close</button></form>
+    <div id="sr"></div>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>linkedinmedia.org</h3><p>A data desk for India's economy, markets, banks and capital, and the global forces acting on them. Each chart is drawn from the figures in the sources cited with it; each story summarises that reporting.</p></div>
+      <div><h3>Sections</h3><a href="section-economy.html">Economy</a><a href="section-markets.html">Markets</a><a href="section-banking.html">Banking</a><a href="section-capital.html">Capital</a><a href="section-world.html">World</a></div>
+      <div><h3>Method</h3><p>We chart published figures only, label every unit and date, and note when a number is provisional or a company forecast.</p><a href="index.html" data-open-search="">Search the chart book</a></div>
+    </div>
+    <nav class="legal" aria-label="Site information"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="newsletter.html">Newsletter</a><a href="advertise.html">Advertise</a><a href="archive.html">All stories</a><a href="editorial-policy.html">Editorial policy</a><a href="fact-checking-policy.html">Fact-checking</a><a href="corrections-policy.html">Corrections</a><a href="grievance-redressal.html">Grievance redressal</a><a href="privacy-policy.html">Privacy</a><a href="cookie-policy.html">Cookies</a><a href="terms-and-conditions.html">Terms</a></nav><div class="fine">© 2026 linkedinmedia.org. Data as of 25 November 2026. Not investment advice. An independent publication. Not affiliated with, sponsored or endorsed by LinkedIn Corporation.</div>
+  </div>
+</footer>
+
+
+
+<script src="site.js" defer></script>
+</body></html>
